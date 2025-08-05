@@ -1,4 +1,5 @@
 galaxy_info:
+  role_name: noteapp
   author: AmrDabour
   description: Deploy a Note-Taking Web Application on AWS EC2 with Ansible
   company: ""
